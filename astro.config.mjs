@@ -4,6 +4,7 @@ import starlight from '@astrojs/starlight';
 import starlightImageZoom from 'starlight-image-zoom';
 
 export default defineConfig({
+	site: 'https://www.ruchan.dev',
 	integrations: [
 		starlight({
 			title: "Ruchan's Notebook",
