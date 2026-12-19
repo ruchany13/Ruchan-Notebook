@@ -54,6 +54,16 @@ theme:
 plugins:
   - search
   - glightbox # for image zooming
+  - i18n:
+      docs_structure: suffix
+      languages:
+        - locale: en
+          name: English
+          default: true
+          build: true
+        - locale: tr
+          name: Türkçe
+          build: true
 
 # This used for color, and can name to code blocks
 markdown_extensions:
@@ -75,7 +85,6 @@ markdown_extensions:
 nav:
   - Home: 
     - index.md
-    - about/resume.md
 
   - Kubernetes:
     - Kubernetes Setup with Kuebadm: Kubernetes/Kubeadm.md
