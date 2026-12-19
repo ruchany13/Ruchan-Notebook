@@ -68,7 +68,7 @@ mysql -u root -p
     
     - Find `bind-address` in file and change `127.0.0.1`to `0.0.0.0`.
     
-    ```conf
+    ```ini
     bind-address            = 0.0.0.0
     ```
     
