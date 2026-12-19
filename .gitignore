@@ -1,0 +1,11 @@
+# Astro
+node_modules/
+dist/
+.astro/
+
+# MkDocs build output / cache
+site/
+.cache/
+
+.DS_Store
+.env

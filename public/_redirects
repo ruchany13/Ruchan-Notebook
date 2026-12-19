@@ -1,0 +1,12 @@
+# Old MkDocs URLs -> new Starlight URLs (Cloudflare Pages)
+/Kubernetes/Kubeadm/                  /kubernetes/kubeadm/                 301
+/Kubernetes/sealed-secret/            /kubernetes/sealed-secret/           301
+/Kubernetes/Resource/                 /kubernetes/learning-resources/      301
+/Docker/nginxlb/                      /docker/nginx-load-balancer/         301
+/Docker/PassboltWithDB/               /docker/passbolt-with-mariadb/       301
+/Docker/DockerRegistry/               /docker/image-registry/              301
+/Docker/PrivateRegistry/              /docker/private-registry/            301
+/blog/barman/BarmanSetupLocal/        /postgresql/barman-setup/            301
+/blog/barman/BarmanPITR/              /postgresql/barman-pitr/             301
+/blog/barman/BarmanRecveryRemote/     /postgresql/barman-restore-remote/   301
+/Projects/Tubitak/                    /projects/tubitak/                   301

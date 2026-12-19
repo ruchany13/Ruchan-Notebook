@@ -1,5 +1,5 @@
 ---
-title: Ana Sayfa
+title: Home
 ---
 # 👨‍💻 Ben Ruchan 👋
 
